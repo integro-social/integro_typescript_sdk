@@ -8,7 +8,7 @@ import type { UserAccountNotification } from "../../types/domain/UserAccountNoti
 
 export const userAccountNotification = {
   /**
-   * List the caller's own notification choices per social account one page at a time, or exactly those on the accounts named by `social_account_uids`. An account without an entry rings both the message sound and the call alert.
+   * List the caller's own notification choices per social account one page at a time, or exactly those on the accounts named by `social_account_uids`. An account without an entry has every choice on: message sound, call alert and status alert.
    *
    * Authenticated user acting on their own account.
    */

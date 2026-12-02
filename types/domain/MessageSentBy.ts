@@ -5,7 +5,7 @@
  * tell machine sends from human takeovers without correlation heuristics.
  * `None` on inbound rows.
  */
-export type MessageSentBy = "api_key" | "user" | "platform" | "ghl" | "campaign";
+export type MessageSentBy = "api_key" | "user" | "platform" | "ghl" | "campaign" | "notification";
 
 /** Every `MessageSentBy`, in declaration order. */
-export const MESSAGE_SENT_BY = ["api_key", "user", "platform", "ghl", "campaign"] as const satisfies readonly MessageSentBy[];
+export const MESSAGE_SENT_BY = ["api_key", "user", "platform", "ghl", "campaign", "notification"] as const satisfies readonly MessageSentBy[];

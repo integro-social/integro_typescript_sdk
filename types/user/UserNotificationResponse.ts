@@ -6,4 +6,9 @@ import type { MessageChime } from "../domain/MessageChime";
  */
 export type UserNotificationResponse = {
   message_chime: MessageChime,
+  /**
+   * The newest account notice the caller has seen; 0 when none. Counting
+   * `accountNotice.count` after it gives the unseen ones.
+   */
+  account_notice_seen_id: number,
 };

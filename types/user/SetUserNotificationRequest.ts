@@ -2,5 +2,10 @@
 import type { MessageChime } from "../domain/MessageChime";
 
 export type SetUserNotificationRequest = {
-  message_chime: MessageChime,
+  message_chime: MessageChime | null,
+  /**
+   * The newest account notice the caller has now seen. Never moves back: an
+   * id below the stored one keeps the stored one.
+   */
+  account_notice_seen_id: number | null,
 };

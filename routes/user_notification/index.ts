@@ -6,7 +6,7 @@ import type { UserNotificationResponse } from "../../types/user/UserNotification
 
 export const userNotification = {
   /**
-   * Get the caller's own notification choices that are not tied to one account: the sound a new message plays. Defaults stand until the caller changes them.
+   * Get the caller's own notification choices that are not tied to one account: the sound a new message plays and the newest account notice they have seen. Defaults stand until the caller changes them.
    *
    * Authenticated user acting on their own account.
    */
@@ -14,7 +14,7 @@ export const userNotification = {
     endpoint: "/user/me/notification",
   }),
   /**
-   * Change the caller's own notification choices that are not tied to one account.
+   * Change the caller's own notification choices that are not tied to one account; a `null` choice stays as it is.
    *
    * Authenticated user acting on their own account.
    */

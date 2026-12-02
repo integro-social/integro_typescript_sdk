@@ -18,4 +18,8 @@ export type SetUserAccountNotificationRequest = {
    * Incoming calls on these accounts raise the call alert: popup and ringtone.
    */
   call_alert: boolean | null,
+  /**
+   * These accounts' notices reach the caller by push and by their whatsapp notifier.
+   */
+  status_alert: boolean | null,
 };

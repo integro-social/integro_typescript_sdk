@@ -5,7 +5,7 @@ import type { Uid } from "../primitives/Uid";
 /**
  * One operator's notification choices on one social account, personal to
  * them: muting a line for oneself never silences a colleague. An account
- * without an entry rings both.
+ * without an entry has every choice on.
  */
 export type UserAccountNotification = {
   social_account_uid: Uid,
@@ -17,5 +17,10 @@ export type UserAccountNotification = {
    * Incoming calls on the account raise the call alert: popup and ringtone.
    */
   call_alert: boolean,
+  /**
+   * The account's notices (connected, removed, down, banned, recovered, …)
+   * reach the operator by push and by their whatsapp notifier.
+   */
+  status_alert: boolean,
   updated_at: Timestamp,
 };
